@@ -1,0 +1,1 @@
+заметки по совместной работе: fork, upstream, fetch, pull request.
